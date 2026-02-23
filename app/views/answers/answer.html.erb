@@ -1,0 +1,13 @@
+<h1>Stupid coaching</h1>
+<div class="container">
+  <div class="d-flex">
+    <div class="vr w"></div>
+    <div><p><%= @question %><span class="fst-italic"><br>-You</span></p></div>
+  </div>
+  <div class="d-flex">
+    <div class="vr"></div>
+    <div><p class="fw-bold"><%= @answer %><span class="fst-italic fw-medium"><br>-Teacher</span></p></div>
+  </div>
+</div>
+
+<%= link_to "Ask a new question", ask_path %>
